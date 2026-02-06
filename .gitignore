@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+*.csv
+*.pcap
+*.pcapng
+
+.env
+.DS_Store
+Thumbs.db
